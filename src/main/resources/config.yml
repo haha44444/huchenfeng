@@ -1,0 +1,50 @@
+messages:
+  prefix: "&f户晨风："
+  apple: "&6%player% 吃下了苹果食物，成为了尊贵的&c苹果人"
+  android: "&7%player% 吃下了安卓食物，成为了低贱的&a安卓人"
+  undefined: "&d%player% 吃下了未定义的食物"
+  bed: "&f你不能睡觉，周围有&a户晨风&f在游荡"
+
+# https://jd.papermc.io/paper/1.21.4/org/bukkit/ChatColor.html
+glowing-color:
+  android: "GREEN"
+  apple: "RED"
+
+# https://jd.papermc.io/paper/1.21.4/org/bukkit/Material.html
+foods:
+  apple:
+    - GOLDEN_APPLE
+    - ENCHANTED_GOLDEN_APPLE
+    - APPLE
+    - GOLDEN_CARROT
+    - PUMPKIN_PIE
+  android:
+    - BREAD
+    - BAKED_POTATO
+    - COOKED_BEEF
+    - COOKED_CHICKEN
+    - COOKED_MUTTON
+    - COOKED_PORKCHOP
+    - MUSHROOM_STEW
+    - CARROT
+    - BEETROOT
+
+# https://jd.papermc.io/paper/1.21.4/org/bukkit/potion/PotionEffectType.html
+# Format: PotionEffectType,Tick,Level
+# 20 tick = 1 sec
+effect:
+  apple:
+    - REGENERATION,200,1
+    - GLOWING,200,0
+  android:
+    - SATURATION,200,0
+    - GLOWING,200,0
+
+# https://jd.papermc.io/paper/1.21.4/io/papermc/paper/registry/keys/AttributeKeys.html
+# Format: AttributeKey,Tick,Value
+# 20 tick = 1 sec
+attribute:
+  apple:
+    - minecraft:scale,200,2.0
+  android:
+    - minecraft:scale,200,0.5

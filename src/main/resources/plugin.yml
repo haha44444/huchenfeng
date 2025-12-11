@@ -1,0 +1,14 @@
+name: huchenfeng
+version: '1.0-SNAPSHOT'
+main: top.haha44444.huchenfeng.Huchenfeng
+api-version: '1.21'
+author: haha44444
+folia-supported: true
+
+
+commands:
+  huchenfeng:
+    description: Main command
+    usage: "/huchenfeng reload"
+    aliases: [hcf]
+    permission: huchenfeng.admin
